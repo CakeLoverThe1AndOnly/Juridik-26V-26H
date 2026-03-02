@@ -1,1 +1,32 @@
 
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f8;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 12px;
+    width: 600px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.pdf-link {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.pdf-link:hover {
+    background: #1d4ed8;
+}
